@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EBM TELECOM S.L. — Soluciones y Financiación</title>
+  <meta name="description" content="EBM TELECOM S.L. — Soluciones de financiación y gestión de proyectos en telecomunicaciones y construcción.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --blue:#0b5ed7;
+      --yellow:#ffd400;
+      --dark:#0f1724;
+      --muted:#6b7280;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;color:var(--dark);background:#fff;line-height:1.45}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+    .logo .mark{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--blue),#1e90ff);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;padding:48px 0}
+    .hero h1{font-size:clamp(28px,5vw,44px);margin:0}
+    .hero p{color:var(--muted);margin:14px 0 20px}
+    .cta{display:inline-block;background:var(--blue);color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+    .alt-cta{display:inline-block;border:2px solid var(--blue);color:var(--blue);padding:10px 16px;border-radius:10px;text-decoration:none;margin-left:10px}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:20px}
+    .card{border:1px solid #eef2f6;padding:18px;border-radius:12px;background:#fff}
+    .card h3{margin:0 0 8px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    section{padding:36px 0;border-top:1px solid #f3f4f6}
+    .two-col{display:grid;grid-template-columns:1fr 420px;gap:32px}
+    .list{margin:0;padding:0;list-style:none}
+    footer{padding:24px 0;color:var(--muted);font-size:14px;text-align:center}
+    @media (max-width:880px){.two-col{grid-template-columns:1fr}header{padding:10px 0}.hero{padding:28px 0}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="logo" href="#">
+        <div class="mark">EB</div>
+        <div>
+          <div style="font-weight:800">EBM TELECOM S.L.</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:2px">Soluciones y financiación</div>
+        </div>
+      </a>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Financiación y ejecución de proyectos en telecomunicaciones y construcción</h1>
+          <p style="max-width:70%">EBM TELECOM S.L. ofrece soluciones de financiación, gestión y ejecución para proyectos de alto impacto en infraestructuras y desarrollos residenciales/comerciales. Rentabilidad, garantías en terreno y entrega profesional.</p>
+          <div style="margin-top:18px">
+            <a class="cta" href="#contacto">Contacte con nosotros</a>
+            <a class="alt-cta" href="#proyectos">Ver proyectos</a>
+          </div>
+          <div class="cards" style="margin-top:26px">
+            <div class="card"><h3>Financiación directa</h3><p>Modelos de crédito con garantías en suelo y estructuras de retorno flexibles.</p></div>
+            <div class="card"><h3>Gestión de proyectos</h3><p>Dirección técnica, planificación y supervisión hasta entrega llave en mano.</p></div>
+            <div class="card"><h3>Asesoría legal y fiscal</h3><p>Estructuras societarias y cumplimiento local.</p></div>
+          </div>
+        </div>
+      </section>
+      <section id="contacto">
+        <div class="container">
+          <h2>Contacte con EBM TELECOM</h2>
+          <form action="mailto:info@ebmtelecom.es" method="post" enctype="text/plain" style="max-width:700px;margin-top:18px">
+            <label>Nombre</label>
+            <input name="Nombre" required style="width:100%;padding:10px;border:1px solid #e6e9ef;border-radius:8px;margin-bottom:12px">
+            <label>Email</label>
+            <input type="email" name="Email" required style="width:100%;padding:10px;border:1px solid #e6e9ef;border-radius:8px;margin-bottom:12px">
+            <label>Mensaje</label>
+            <textarea name="Mensaje" required style="width:100%;padding:10px;border:1px solid #e6e9ef;border-radius:8px;height:140px;margin-bottom:12px"></textarea>
+            <button type="submit" style="background:var(--blue);color:#fff;padding:12px 16px;border-radius:10px;border:0;font-weight:700">Enviar mensaje</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      © <span id="year"></span> EBM TELECOM S.L. — Todos los derechos reservados.
+    </footer>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
